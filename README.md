@@ -51,7 +51,6 @@ Flame/
 
    ```bash
    cd Flame-
- 
 
 3. Open `index.html` in your web browser.
 
@@ -75,7 +74,6 @@ Through this project, I practiced:
 **Abnet Molla**
 
 GitHub: [@Ab-dev16](https://github.com/Ab-dev16)
-
 
 ⭐ If you like this project, feel free to explore the repository!
 
