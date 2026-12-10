@@ -20,15 +20,14 @@ The CSS animation makes the flame move continuously, creating a flickering fire 
 
 ## 📂 Project Structure
 
-```text
 Flame/
 │
-├── index.html
-├── README.md
+├── css/
+│   └── style.css
 │
-└── css/
-    └── style.css
-```
+├── index.html
+│
+└── README.md
 
 ## ✨ Features
 
