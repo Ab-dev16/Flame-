@@ -76,7 +76,6 @@ Through this project, I practiced:
 
 GitHub: [@Ab-dev16](https://github.com/Ab-dev16)
 
----
 
 ⭐ If you like this project, feel free to explore the repository!
 
