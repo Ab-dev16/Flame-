@@ -51,7 +51,7 @@ Flame/
 
    ```bash
    cd Flame-
-   ```
+ 
 
 3. Open `index.html` in your web browser.
 
